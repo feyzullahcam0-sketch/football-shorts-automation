@@ -1,0 +1,55 @@
+
+{
+  "channel": "Football Edits",
+  "language": "en",
+  "platform": "YouTube Shorts",
+  "daily_uploads": 1,
+  "duration_seconds": 20,
+  "resolution": "1080x1920",
+  "style": "Phonk Aggressive Cinematic",
+  "players": [
+    "Michael Olise",
+    "Lamine Yamal",
+    "Arda Guler",
+    "Jamal Musiala",
+    "Kylian Mbappe",
+    "Vinicius Junior"
+  ],
+  "content": {
+    "type": "football_highlights",
+    "moments": [
+      "best_dribbles",
+      "amazing_skills",
+      "goals",
+      "assists",
+      "celebrations",
+      "special_moments"
+    ],
+    "quality_filter": true,
+    "avoid_duplicate_clips": true
+  },
+  "music": {
+    "style": [
+      "Phonk",
+      "Aggressive Phonk",
+      "Cinematic Trap"
+    ],
+    "copyright_safe_only": true,
+    "source": "YouTube Audio Library",
+    "check_license": true,
+    "check_attribution": true
+  },
+  "effects": [
+    "beat_sync",
+    "velocity",
+    "zoom",
+    "shake",
+    "flash",
+    "slow_motion",
+    "smooth_transitions"
+  ],
+  "copyright": {
+    "use_authorized_footage_only": true,
+    "skip_unlicensed_media": true
+  }
+}
